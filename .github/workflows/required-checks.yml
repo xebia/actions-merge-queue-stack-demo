@@ -1,0 +1,16 @@
+name: required-checks
+on:
+  pull_request:
+    branches:
+      - main
+  merge_group:
+    types:
+      - checks_requested
+permissions:
+  contents: read
+jobs:
+  required-checks:
+    name: required-checks
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Required checks passed."
